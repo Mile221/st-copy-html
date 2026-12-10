@@ -1,0 +1,10 @@
+{
+  "display_name": "复制小剧场",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "me",
+  "version": "2.0.0",
+  "auto_update": false
+}
